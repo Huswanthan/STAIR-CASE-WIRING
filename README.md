@@ -50,6 +50,6 @@ is connected to one end of the lamp holder.
 
 ## Result: 
 
-The experiment was performed sucessfully.
+The experiment was performed sucessfully. 
 
 
